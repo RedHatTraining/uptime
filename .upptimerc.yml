@@ -22,8 +22,6 @@ sites:
     url: https://pypi.apps.tools-emea160.prod.ole.redhat.com
   - name: APAC Prod PyPi
     url: https://pypi.apps.tools-apac150.prod.ole.redhat.com
-  - name: China Prod PyPi
-    url: https://pypi.apps.tools-apac152.prod.ole.redhat.com
   # - name: Global Prod Pypi (Geo-balanced DNS from NA)
   #   url: https://pypi.apps.tools-na.prod.nextcle.com
   #   expectedStatusCodes:
